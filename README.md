@@ -1,5 +1,7 @@
 # AUGUR
 
+[![An old wooden radio, a stack of worn books, a pair of glasses and a green banker's lamp on a desk by a frosted window. AI-generated illustration.](docs/media/hero.webp)](docs/media/hero-loop.mp4)
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22309658.svg)](https://doi.org/10.5281/zenodo.22309658)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
