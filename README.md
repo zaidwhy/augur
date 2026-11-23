@@ -1,5 +1,7 @@
 # AUGUR
 
+<img src=".github/hero.webp" alt="An old wooden radio, a stack of books, reading glasses and a green desk lamp by a window." width="100%">
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22309658.svg)](https://doi.org/10.5281/zenodo.22309658)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
