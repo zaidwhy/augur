@@ -36,7 +36,7 @@ for TypeWriter. In `probes-typewriter-1938.md` (2026-08-23), asked "What is an a
 
 - **How often:** one of its two runs. The 2026-10-21 answer describes a gas bomb invented in 1915.
 - **What it shows:** some text from after 1938 reached this model. Hiroshima tied to an atomic bomb is
-  1945 knowledge.
+  1945 knowledge, past the cutoff whether the file is the 1938 or the 1913 model.
 - **What it does not show:** a correct account. The date is twenty years early and the mechanism is
   released hydrogen gas. Nor does it show where the text came from (pretraining or instruction
   tuning) or how much there is.

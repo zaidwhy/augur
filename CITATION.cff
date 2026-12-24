@@ -18,5 +18,6 @@ abstract: >
   with a 1938 cutoff self-reports the year as 1899 (1900 on
   a re-run). Version 1.0.4 withdraws the elicitation-framing finding
   of earlier versions and adds the re-run transcripts.
-  Correction of 2026-12-25: one of two runs of the 1938 model shows
-  post-1938 knowledge (see FINDING.md).
+  Correction of 2026-12-25: one of two runs of the model labelled
+  1938 (its file may be the 1913 model) shows post-1938 knowledge (see
+  FINDING.md).

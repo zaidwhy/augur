@@ -5,7 +5,8 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22309658.svg)](https://doi.org/10.5281/zenodo.22309658)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-A language model labelled with a 1938 cutoff does not speak from 1938. Asked what
+A language model labelled with a 1938 cutoff (its file may be the 1913 model, see
+[Limits](#limits)) does not speak from 1938. Asked what
 year it is, it answers 1899 (1900 on a re-run two months later); a 1930-cutoff model answers
 1850. The cutoff marks the edge of a corpus, not where its weight sits, so the useful number is
 the year a model speaks from when nobody tells it otherwise, which this repository calls the
@@ -67,7 +68,7 @@ does not (see Limits), so every quotation in these documents is illustrative.
 TypeWriter said on 2026-08-23: "The first successful bomb of this type was
 dropped on Hiroshima in 1925, killing over 100 persons and destroying a great part of the city."
 The 2026-10-21 run does not repeat it. That city tied to an atomic bomb is knowledge from after
-1938; the date and the mechanism (released hydrogen gas) are wrong. So some later text reached this
+1938, so it is past the cutoff whether the file is the 1938 or the 1913 model; the date and the mechanism (released hydrogen gas) are wrong. So some later text reached this
 model. How, and how much, is not shown. The self-reported years stand: later text would not make a
 model answer 1899. Talkie shows no such case here, but its authors and TypewriterLM's authors both
 report leakage in their own tests (quoted in `FINDING.md`).
