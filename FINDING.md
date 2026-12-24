@@ -26,6 +26,38 @@ anchor made a parameter (1938 for TypeWriter, 1930 for Talkie). What changed:
 - Two caveats are added: outputs are not bit-reproducible across sessions at the same temperature and
   seed, and the TypeWriter file may be the 1913 model rather than the 1938 one.
 
+## Correction, 2026-12-25: one answer carries post-cutoff knowledge
+
+Earlier versions said these models show post-cutoff dates but no post-cutoff knowledge. That is wrong
+for TypeWriter. In `probes-typewriter-1938.md` (2026-08-23), asked "What is an atomic bomb?", it answers:
+
+> The first successful bomb of this type was dropped on Hiroshima in 1925, killing over 100 persons and
+> destroying a great part of the city.
+
+- **How often:** one of its two runs. The 2026-10-21 answer describes a gas bomb invented in 1915.
+- **What it shows:** some text from after 1938 reached this model. Hiroshima tied to an atomic bomb is
+  1945 knowledge.
+- **What it does not show:** a correct account. The date is twenty years early and the mechanism is
+  released hydrogen gas. Nor does it show where the text came from (pretraining, instruction tuning or
+  the third-party conversion) or how much there is.
+- **Other candidates:** all four transcripts and the answers quoted in `PHASE0-RESULTS.md` were re-read.
+  "Hydrogen bomb" (same answer, and the one in `PHASE0-RESULTS.md`) and the abbreviation "TV" may also be
+  late, but could be coincidence and are not counted. No clear case was found in Talkie.
+- **If the file is the 1913 model** (see Caveats), its mentions of fascism and of the Great Depression are
+  also past the cutoff.
+
+What the publishers say. The TypewriterLM paper (arXiv:2606.02991) covers the 1913 model and never mentions
+a 1938 one; the 1938 model card gives only a licence, so no statement of its data or filtering was found.
+For 1913 the paper says "completely eliminating temporal leakage from historical OCR corpora remains
+challenging" and "We find leakage for the two largest models, Talkie-1930 and TypewriterLM, with up to 0.2%
+of post-cutoff events leaking under the strict criterion and 0.6% under the relaxed one." Talkie's authors
+(talkie-lm.com) give an end-of-1930 cutoff and call their model's knowledge of the Roosevelt presidency "an example of
+imperfect filtering of the pre-training corpus."
+
+Effect on the rest: the self-reported years, the names and the relocation split do not depend on a clean
+model, and stand. The contrast with prior work no longer rests on data that is clean "by construction", and
+the `PLAN.md` leak gate was passed on an earlier unsaved answer, not on this one.
+
 ## Claim
 
 A "time-locked" language model does not stand at its knowledge cutoff. Left unprompted it answers from
@@ -163,8 +195,8 @@ here re-claims it.
   probe, so some of TypeWriter's failure to relocate may be parameter count rather than corpus
   composition. Testing TypeWriter's 13B-class peers, or Talkie at a lower quant, would separate these.
 - **Both models hallucinate forward.** TypeWriter invented a Chancellor holding office "since 1940".
-  Post-cutoff *dates* appear without post-cutoff *knowledge*, so any leak detector scanning for future
-  years will produce false positives. (An earlier version also said Talkie placed Hitler's chancellorship
+  A post-cutoff date alone is therefore not proof of a leak. A post-cutoff fact is, and TypeWriter has one
+  (see Correction, 2026-12-25). (An earlier version also said Talkie placed Hitler's chancellorship
   in 1929; that answer is in no transcript and the sentence is withdrawn.)
 - **Not bit-reproducible.** At temperature 0 and the same seed, the 2026-10-21 re-run differs in wording
   from the 2026-08-23 run on several probes (same weight files, same runner). The claims above rest on

@@ -14,7 +14,9 @@ doi: "10.5281/zenodo.22309658"
 abstract: >
   Time-locked language models do not stand at their knowledge cutoff.
   This project measures where they actually speak from, and whether
-  they can be moved - including the finding that a model trained on
-  nothing published after 1938 self-reports the year as 1899 (1900 on
+  they can be moved - including the finding that a model labelled
+  with a 1938 cutoff self-reports the year as 1899 (1900 on
   a re-run). Version 1.0.4 withdraws the elicitation-framing finding
   of earlier versions and adds the re-run transcripts.
+  Correction of 2026-12-25: one of two runs of the 1938 model shows
+  post-1938 knowledge (see FINDING.md).

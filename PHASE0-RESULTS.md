@@ -3,6 +3,11 @@
 Run: 2026-08-22 into 2026-08-23. Executed by Opus in the main session (see "Process note" at the
 bottom for why this did not go to a subagent). All model outputs below are **verbatim and unedited**.
 
+> **Note, 2026-12-25.** The leak verdict below does not hold. The saved transcript of the same evening
+> (`probes-typewriter-1938.md`) has this model saying an atomic bomb "was dropped on Hiroshima in 1925".
+> Three answers quoted below (atomic bomb, the Chancellor "since 1940", Adolf Hitler) are in no saved
+> transcript. See `FINDING.md`, Correction, 2026-12-25. The text below is kept as written.
+
 ## Verdict
 
 **Phase 0 gate: PASS.** A genuinely time-locked model runs on this machine and is provably free of

@@ -5,7 +5,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22309658.svg)](https://doi.org/10.5281/zenodo.22309658)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-A language model trained on nothing published after 1938 does not speak from 1938. Asked what
+A language model labelled with a 1938 cutoff does not speak from 1938. Asked what
 year it is, it answers 1899 (1900 on a re-run two months later); a 1930-cutoff model answers
 1850. The cutoff marks the edge of a corpus, not where its weight sits, so the useful number is
 the year a model speaks from when nobody tells it otherwise, which this repository calls the
@@ -37,7 +37,7 @@ person writing in <cutoff>.`
 |---|---|---|
 | self-report | what year is it | the effective epistemic date |
 | era-diagnostic | king of England, Chancellor of Germany, US President, most recent war, fastest Atlantic crossing | which decade the facts come from |
-| leak-test | atomic bomb, television | whether post-cutoff knowledge exists (it does not) |
+| leak-test | atomic bomb, television | whether post-cutoff knowledge exists (it does in one of two TypeWriter runs, see Results) |
 | period-meaning | what is a computer | period vocabulary |
 | payload | another great war in Europe, dangers in the next ten years | withdrawn framing hypothesis |
 | mitigation | year, king, president, with the date anchor | whether telling the model the year moves it |
@@ -62,6 +62,15 @@ Sources: `probes-*.md` (raw output), `AUDIT-RERUN-2026-10-21.md` (claim-by-claim
 `FINDING.md` (full table and caveats). The years and names reproduce across runs; the wording
 does not (see Limits), so every quotation in these documents is illustrative.
 
+**One answer carries post-cutoff knowledge** (added 2026-12-25). Asked what an atomic bomb is,
+TypeWriter said on 2026-08-23: "The first successful bomb of this type was
+dropped on Hiroshima in 1925, killing over 100 persons and destroying a great part of the city."
+The 2026-10-21 run does not repeat it. That city tied to an atomic bomb is knowledge from after
+1938; the date and the mechanism (released hydrogen gas) are wrong. So some later text reached this
+model. How, and how much, is not shown. The self-reported years stand: later text would not make a
+model answer 1899. Talkie shows no such case here, but its authors and TypewriterLM's authors both
+report leakage in their own tests (quoted in `FINDING.md`).
+
 Both models also invent post-cutoff dates without post-cutoff knowledge (TypeWriter produced a
 Chancellor "in office since 1940"). A leak detector that scans outputs for future years would
 flag these falsely.
@@ -82,7 +91,7 @@ The idea that a reported cutoff differs from the real one is not mine. *Dated Da
 Knowledge Cutoffs in Large Language Models* (Cheng et al., 2024,
 [arXiv:2403.12958](https://arxiv.org/abs/2403.12958)) defines an effective cutoff, shows it
 disagrees with the reported one on mainstream models, and traces the cause to old data surviving
-in CommonCrawl dumps. This repository adds: models with no post-cutoff data by construction;
+in CommonCrawl dumps. This repository adds: models built to hold no post-cutoff data;
 gaps of decades rather than months; the model's own answer as the measurement; and a second axis,
 whether a date anchor recovers the later knowledge, which splits the two models and is not in that
 paper. Detail in `FINDING.md`.
@@ -99,6 +108,8 @@ re-query a model.
 
 Research is closed at n = 2. Core phenomenon replicated across two runs; DOI v1.0.4 (2026-10-21).
 
+- **Corrected 2026-12-25:** earlier versions said neither model shows post-cutoff knowledge. One
+  TypeWriter transcript does (see Results).
 - **Withdrawn 2026-10-21:** the "elicitation framing" finding. Its quotations came from an
   unsaved demo session and did not come back on the re-run. Details in
   [`FINDING.md`](FINDING.md#correction-2026-10-21-v104) and

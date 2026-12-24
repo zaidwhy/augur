@@ -1,5 +1,9 @@
 # AUGUR - Plan of Record
 
+> **Note, 2026-12-25.** The Phase 0 leak test below was recorded as passed. A saved transcript later showed
+> post-1938 knowledge (Hiroshima) in one of two TypeWriter runs, so "uncontaminated by construction" does not
+> hold for that model. See `FINDING.md`. The plan is kept as written.
+
 **Working name:** AUGUR (a Roman priest who read the future from signs). Rename is free on day zero.
 
 **The question:** What can a mind that is genuinely locked in its own time predict about its
