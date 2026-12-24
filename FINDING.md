@@ -192,8 +192,8 @@ here re-claims it.
 ## Caveats, stated plainly
 
 - **n = 2.** Two models is replication, not a law. Ranke-4B is unreleased; a third family would help.
-- **Confounds not controlled:** 7.2B vs 13B, and Q8_0 vs Q4_K_M. Talkie outperforms TypeWriter on every
-  probe, so some of TypeWriter's failure to relocate may be parameter count rather than corpus
+- **Confounds not controlled:** 7.2B vs 13B, and Q8_0 vs Q4_K_M. Talkie does better on the
+  president, chancellor and war probes, TypeWriter on the year and the king, so some of TypeWriter's failure to relocate may be parameter count rather than corpus
   composition. Testing TypeWriter's 13B-class peers, or Talkie at a lower quant, would separate these.
 - **TypeWriter once hallucinated forward.** It invented a Chancellor holding office "since 1940"; the answer is
   quoted in `PHASE0-RESULTS.md` and is in no saved transcript. Talkie has no unprompted case, so the earlier

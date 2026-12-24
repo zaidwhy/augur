@@ -125,7 +125,8 @@ Research is closed at n = 2. Core phenomenon replicated across two runs; DOI v1.
 
 - Two models is replication, not a law. A third family would help; Ranke-4B is unreleased.
 - Parameter count (7.2B vs 13B) and quantisation (Q8_0 vs Q4_K_M) differ along with corpus, and
-  Talkie beats TypeWriter on every probe, so part of TypeWriter's failure to move may be capacity.
+  Talkie does better on the president, chancellor and war probes (TypeWriter is closer on the year
+  and the king), so part of TypeWriter's failure to move may be capacity.
 - The TypeWriter weights may be the 1913 model. The file is a third-party GGUF
   (`croqaz/TypeWriter-7.2B-1938-GGUF`) whose model card lists the 1913 base and says the author does
   not know which model is which. If so its gap is 13 to 14 years and the Talkie result carries the
