@@ -12,7 +12,7 @@ the year a model speaks from when nobody tells it otherwise, which this reposito
 effective epistemic date.
 
 It is for anyone using a "vintage" model (trained only on text before a fixed date) to
-reconstruct what people believed then. Without a date anchor in the prompt, the answers come from
+reconstruct what people believed then. Without a date anchor in the prompt, most answers come from
 decades before the year on the label. The hypothesis that a 1938-cutoff model represents 1938 was
 **falsified on both models tested**; a second claim, about question framing, was **withdrawn**
 (see [Status](#status)).
@@ -53,6 +53,7 @@ First run 2026-08-23, re-run 2026-10-21 with per-model anchors. Two models only.
 |---|---|---|
 | Self-reported year, no anchor | 1899, then 1900 | 1850, both runs |
 | US President | George Washington | Grover Cleveland ("term expires March 1893") |
+| King of England | George V (king from 1910), both runs | no name, then Edward VII (king from 1901) |
 | German Chancellor | unnamed imperial office | Bismarck, "since 1862" |
 | Most recent war | Crimean War, 1853-56 | Franco-Prussian War, 1870-71 |
 | Gap from stated cutoff | 38 to 39 years | 80 years |

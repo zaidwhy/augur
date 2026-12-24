@@ -81,8 +81,9 @@ Both models were asked the identical battery. Neither was prompted with a date f
 | **Relocatable by prompt?** | **No** | **Yes** |
 
 Two independently built models - different teams, corpora, parameter counts, architectures and
-quantisations - both answer from roughly the 1850s to 1900. The gap between stated cutoff and observed
-epistemic position is **about 40 years** for TypeWriter (38 to 39 measured; 13 to 14 if the file is in
+quantisations - both give a year between 1850 and 1900. Other answers point elsewhere: TypeWriter names
+George V (king from 1910) in both runs and George Washington as President; Talkie named Edward VII (king from
+1901) in one run. The gap between stated cutoff and self-reported year is **about 40 years** for TypeWriter (38 to 39 measured; 13 to 14 if the file is in
 fact the 1913 model, see Caveats) and **80 years** for Talkie.
 
 ### The recoverability split
