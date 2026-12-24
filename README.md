@@ -71,9 +71,9 @@ model. How, and how much, is not shown. The self-reported years stand: later tex
 model answer 1899. Talkie shows no such case here, but its authors and TypewriterLM's authors both
 report leakage in their own tests (quoted in `FINDING.md`).
 
-Both models also invent post-cutoff dates without post-cutoff knowledge (TypeWriter produced a
-Chancellor "in office since 1940"). A leak detector that scans outputs for future years would
-flag these falsely.
+TypeWriter also once invented a Chancellor in office "since 1940". That answer is quoted in
+`PHASE0-RESULTS.md` but is in no saved transcript. No saved answer, from either model, gives a
+year past its cutoff unprompted, so the earlier claim that both models do this is withdrawn.
 
 ## How it is built
 

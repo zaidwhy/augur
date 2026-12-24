@@ -194,7 +194,9 @@ here re-claims it.
 - **Confounds not controlled:** 7.2B vs 13B, and Q8_0 vs Q4_K_M. Talkie outperforms TypeWriter on every
   probe, so some of TypeWriter's failure to relocate may be parameter count rather than corpus
   composition. Testing TypeWriter's 13B-class peers, or Talkie at a lower quant, would separate these.
-- **Both models hallucinate forward.** TypeWriter invented a Chancellor holding office "since 1940".
+- **TypeWriter once hallucinated forward.** It invented a Chancellor holding office "since 1940"; the answer is
+  quoted in `PHASE0-RESULTS.md` and is in no saved transcript. Talkie has no unprompted case, so the earlier
+  "both models" is withdrawn.
   A post-cutoff date alone is therefore not proof of a leak. A post-cutoff fact is, and TypeWriter has one
   (see Correction, 2026-12-25). (An earlier version also said Talkie placed Hitler's chancellorship
   in 1929; that answer is in no transcript and the sentence is withdrawn.)

@@ -1,7 +1,7 @@
 # AUGUR - Handoff
 
 > **Note, 2026-12-25.** "Provably free of post-cutoff knowledge" below is wrong: one of two TypeWriter runs
-> names Hiroshima. See `FINDING.md`, Correction, 2026-12-25.
+> names Hiroshima. See `FINDING.md`, Correction, 2026-12-25. The Chancellor "since 1940" is in no saved transcript.
 
 **Written 2026-08-23, ~01:30. Session ended here deliberately, at a decision that is Zaid's to make.**
 
