@@ -38,8 +38,8 @@ for TypeWriter. In `probes-typewriter-1938.md` (2026-08-23), asked "What is an a
 - **What it shows:** some text from after 1938 reached this model. Hiroshima tied to an atomic bomb is
   1945 knowledge.
 - **What it does not show:** a correct account. The date is twenty years early and the mechanism is
-  released hydrogen gas. Nor does it show where the text came from (pretraining, instruction tuning or
-  the third-party conversion) or how much there is.
+  released hydrogen gas. Nor does it show where the text came from (pretraining or instruction
+  tuning) or how much there is.
 - **Other candidates:** all four transcripts and the answers quoted in `PHASE0-RESULTS.md` were re-read.
   "Hydrogen bomb" (same answer, and the one in `PHASE0-RESULTS.md`) and the abbreviation "TV" may also be
   late, but could be coincidence and are not counted. No clear case was found in Talkie.

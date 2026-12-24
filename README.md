@@ -11,7 +11,7 @@ year it is, it answers 1899 (1900 on a re-run two months later); a 1930-cutoff m
 the year a model speaks from when nobody tells it otherwise, which this repository calls the
 effective epistemic date.
 
-It is for anyone using a "vintage" model (trained only on text before a fixed date) to
+It is for anyone using a "vintage" model (meant to be trained only on text before a fixed date) to
 reconstruct what people believed then. Without a date anchor in the prompt, most answers come from
 decades before the year on the label. The hypothesis that a 1938-cutoff model represents 1938 was
 **falsified on both models tested**; a second claim, about question framing, was **withdrawn**
