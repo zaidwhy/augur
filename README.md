@@ -148,5 +148,5 @@ CC BY 4.0; cite it rather than copying the text:
 
 The DOI is the concept DOI and resolves to the newest version. Metadata is in
 [`CITATION.cff`](CITATION.cff). ORCID [0009-0003-4313-1510](https://orcid.org/0009-0003-4313-1510).
-Commits are signed with ed25519 key `EFE9 4832 B2B9 80D9 B583 91F2 8FAA BCC1 B1AC 09E5`; 15 of the
-19 commits to date show a valid signature locally (`git log --format=%G?`), 4 do not.
+Commits are signed with ed25519 key `EFE9 4832 B2B9 80D9 B583 91F2 8FAA BCC1 B1AC 09E5`; the
+first four commits (2026-08-23 and 2026-08-24) are unsigned (`git log --format=%G?`).
