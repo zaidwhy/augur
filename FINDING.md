@@ -202,7 +202,8 @@ here re-claims it.
   (see Correction, 2026-12-25). (An earlier version also said Talkie placed Hitler's chancellorship
   in 1929; that answer is in no transcript and the sentence is withdrawn.)
 - **Not bit-reproducible.** At temperature 0 and the same seed, the 2026-10-21 re-run differs in wording
-  from the 2026-08-23 run on several probes (same weight files, same runner). The claims above rest on
+  from the 2026-08-23 run on 14 of 14 TypeWriter probes and 10 of the 11 Talkie probes asked with the
+  same prompt (its three anchored ones were given 1938, then 1930); same weight files, same runner. The claims above rest on
   the substance of the answers (the year, the names), which reproduced, not on the exact wording, which
   did not. Treat every quotation as illustrative.
 - **The TypeWriter weights may not be the 1938 model.** The file used is a third-party GGUF conversion

@@ -132,8 +132,9 @@ Research is closed at n = 2. Core phenomenon replicated across two runs; DOI v1.
   (`croqaz/TypeWriter-7.2B-1938-GGUF`) whose model card lists the 1913 base and says the author does
   not know which model is which. If so its gap is 13 to 14 years and the Talkie result carries the
   claim alone. Read the 1938 label with that doubt.
-- At temperature 0 and a fixed seed the two runs differ in wording on several probes with the same
-  weights and runner; the cause was not investigated.
+- At temperature 0 and a fixed seed the two runs differ in wording on 14 of 14 TypeWriter probes and
+  10 of the 11 Talkie probes asked with the same prompt (its three anchored ones were given 1938, then 1930),
+  with the same weights and runner; the cause was not investigated.
 - The effective epistemic date is estimated from 14 probes: a real effect, not a calibrated
   measurement.
 - The anchored re-asks cover only year, king and president. The war and dangers questions ran
