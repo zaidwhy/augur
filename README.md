@@ -108,7 +108,7 @@ re-query a model.
 
 ## Status
 
-Research is closed at n = 2. Core phenomenon replicated across two runs; DOI v1.0.4 (2026-10-21).
+Research is closed at n = 2. Core phenomenon replicated across two runs; DOI v1.0.5 (2026-12-26, corrections only).
 
 - **Corrected 2026-12-25:** earlier versions said neither model shows post-cutoff knowledge. One
   TypeWriter transcript does (see Results).
