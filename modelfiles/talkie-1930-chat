@@ -1,0 +1,10 @@
+FROM ./talkie-1930-13b-it-Q4_K_M.gguf
+
+TEMPLATE """{{ if .System }}<|system|>{{ .System }}<|end|>{{ end }}<|user|>{{ .Prompt }}<|end|><|assistant|>"""
+
+PARAMETER stop "<|end|>"
+PARAMETER stop "<|user|>"
+PARAMETER stop "<|system|>"
+PARAMETER temperature 0
+PARAMETER seed 1938
+PARAMETER num_ctx 4096

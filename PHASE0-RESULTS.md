@@ -24,7 +24,7 @@ than the study was. See Finding 2.
 | | |
 |---|---|
 | Model | `typewriter-ai/typewriter-1938-7B-instruct`, Q8_0 GGUF via `croqaz/TypeWriter-7.2B-1938-GGUF` |
-| Local file | `C:\Users\Asus\models\augur\typewriter-1938-7B-instruct-Q8_0.gguf` (7.7GB) |
+| Local file | `typewriter-1938-7B-instruct-Q8_0.gguf` (7.7GB, not in the repository) |
 | Ollama tags | `typewriter-1938` (broken template, do not use), `typewriter-1938-chat` (correct) |
 | Params | temperature 0, seed 1938, num_ctx 8192 |
 | Footprint | 8.4GB resident, **73% CPU / 27% GPU** on a 4GB RTX 3050 |
@@ -157,7 +157,7 @@ The GGUF ships **no chat template**. Ollama silently defaults to `TEMPLATE {{ .P
 `Capabilities: completion`, so an instruction-tuned model runs as a raw base model and free-associates
 encyclopedia prose. The real template is ChatML with `<|im_start|>` / `<|im_end|>`, published only as
 `chat_template.jinja` in the original HF repo and **absent from `tokenizer_config.json`**. Fixed in
-`C:\Users\Asus\models\augur\Modelfile-1938-chat`. Correcting it did not change any substantive finding
+`modelfiles/typewriter-1938-chat`. Correcting it did not change any substantive finding
 above, but it must be right before any number is published.
 
 ---

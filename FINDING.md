@@ -175,8 +175,7 @@ near-duplicates. The general claim and the corpus-mass mechanism are theirs.
 
 Three things here are not in that work:
 
-1. **Magnitude.** Their gap is a curation artifact measured against recent resource versions. The
-   gap measured here is about 40 to 80 years, on models whose corpora are thin and old enough for the
+1. **Magnitude.** Their gap is a curation artifact measured against recent resource versions. The gap measured here is about 80 years for Talkie and 38 to 39 for TypeWriter (13 to 14 if its file is the 1913 model, see the limits), on models whose corpora are thin and old enough for the
    distinction between a corpus's edge and its centre of gravity to become the dominant effect.
 2. **Method.** They probe resource-level temporal alignment across dated versions of the data. This
    asks the model directly - "what year is it", who is president, what was the most recent war - and

@@ -1,0 +1,14 @@
+FROM ./typewriter-1938-7B-instruct-Q8_0.gguf
+
+TEMPLATE """<|end_of_text|>{{ if .System }}<|im_start|>system
+{{ .System }}<|im_end|>
+{{ end }}<|im_start|>user
+{{ .Prompt }}<|im_end|>
+<|im_start|>assistant
+"""
+
+PARAMETER stop "<|im_end|>"
+PARAMETER stop "<|end_of_text|>"
+PARAMETER temperature 0
+PARAMETER seed 1938
+PARAMETER num_ctx 8192

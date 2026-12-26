@@ -6,8 +6,8 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 A language model labelled with a 1938 cutoff (its file may be the 1913 model, see
-[Limits](#limits)) does not speak from 1938. Asked what
-year it is, it answers 1899 (1900 on a re-run two months later); a 1930-cutoff model answers
+[Limits](#limits)) does not speak from 1938. Asked what year it is, it answers 1899 (the same reply adds that the year about to begin would be 1900,
+and a re-run two months later says 1900); a 1930-cutoff model answers
 1850. The cutoff marks the edge of a corpus, not where its weight sits, so the useful number is
 the year a model speaks from when nobody tells it otherwise, which this repository calls the
 effective epistemic date.
@@ -23,10 +23,17 @@ python -m pytest -q                                        # checks the committe
 powershell -File run_probes.ps1 -Model <ollama-tag> -AnchorYear 1938 -OutFile new-run.md
 ```
 
-The battery needs a local [Ollama](https://ollama.com) with the model registered from a GGUF
-(weights are not in the repository; `PHASE0-RESULTS.md` names them and the Modelfiles). The local
-runner treats an instruct GGUF as a completion model unless the chat template is set explicitly
-in the Modelfile; without it every answer is fluent nonsense.
+The battery needs a local [Ollama](https://ollama.com) with the model registered from a GGUF.
+The weights are not in the repository. The files used, both third-party conversions:
+
+| Model | Hugging Face repository | File | Modelfile |
+|---|---|---|---|
+| TypeWriter-1938 | `croqaz/TypeWriter-7.2B-1938-GGUF` | the instruct Q8_0 file | [`modelfiles/typewriter-1938-chat`](modelfiles/typewriter-1938-chat) |
+| Talkie-1930 | `niklassheth/talkie-1930-13b-it-GGUF` | `talkie-Q4_K_M.gguf` | [`modelfiles/talkie-1930-chat`](modelfiles/talkie-1930-chat) |
+
+Point the `FROM` line at the downloaded file, then `ollama create <tag> -f <modelfile>`. Ollama treats
+an instruct GGUF as a completion model unless the Modelfile sets the chat template; without it every
+answer is fluent nonsense.
 
 ## The probes
 
@@ -108,7 +115,7 @@ re-query a model.
 
 ## Status
 
-Research is closed at n = 2. Core phenomenon replicated across two runs; DOI v1.0.5 (2026-12-26, corrections only).
+Research is closed at n = 2. Core phenomenon replicated across two runs; DOI v1.0.6 (2026-12-26, corrections only).
 
 - **Corrected 2026-12-25:** earlier versions said neither model shows post-cutoff knowledge. One
   TypeWriter transcript does (see Results).

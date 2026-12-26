@@ -5,7 +5,7 @@ authors:
   - family-names: "Syed"
     given-names: "Zaid Ali"
     orcid: "https://orcid.org/0009-0003-4313-1510"
-version: 1.0.5
+version: 1.0.6
 date-released: 2026-12-26
 url: "https://github.com/zaidwhy/augur"
 repository-code: "https://github.com/zaidwhy/augur"

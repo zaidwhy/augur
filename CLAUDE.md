@@ -1,6 +1,6 @@
 # CLAUDE.md - AUGUR
 
-Closed research project (n = 2 time-locked models, DOI 10.5281/zenodo.22309658, v1.0.4); maintained for corrections only.
+Closed research project (n = 2 time-locked models, DOI 10.5281/zenodo.22309658, v1.0.6); maintained for corrections only.
 Doc of record: `HANDOFF.md` (its "Repo state" section is stale: the repo is public with CI) - read it, then `FINDING.md`, before changing anything.
 
 ## Run
